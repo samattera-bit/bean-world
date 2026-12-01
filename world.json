@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-12-01",
   "bean": {
     "name": "Pinto",
     "placeholder_name": "Pinto",
@@ -23,7 +23,7 @@
       "painting with soft colors",
       "baking tiny warm bread"
     ],
-    "mood_word": "gentle",
+    "mood_word": "peaceful",
     "memories": [
       {
         "date": "2026-11-10",
@@ -56,6 +56,10 @@
       {
         "date": "2026-11-27",
         "text": "Hummed a quiet lullaby under the striped music canopy as the first stars appeared."
+      },
+      {
+        "date": "2026-11-30",
+        "text": "Watched soft ripples grow across the quiet pond before sipping warm chamomile tea."
       }
     ],
     "name_story": "His formal name is Pinto Bean, and everyone in the meadow calls him Pinto. He listened to the soft sounds of the meadow, and it felt just right.",
@@ -302,7 +306,7 @@
         "play": 0,
         "wonder": 0
       },
-      "preference_weight": 0.9
+      "preference_weight": 1
     },
     {
       "id": "hum_tunes",
@@ -548,15 +552,22 @@
       "text": "This morning I baked tiny loaves and picked a little basket of crisp sweet peas in the garden. One loaf came out with a crust a tiny bit too crunchy, so I dipped it in warm chamomile tea. After my afternoon nap I swung slowly under the big tree and watched soft clouds float by. At dusk I sat on the woven rug under the striped canopy and hummed a quiet lullaby for the first stars.",
       "image": "assets/diary/2026-11-27.webp",
       "image_alt": "Pinto sits on the woven rug beneath the striped cloth canopy at dusk beside his small wooden xylophone and a little basket of sweet peas, humming gently as evening settles."
+    },
+    {
+      "date": "2026-11-30",
+      "title": "A quiet pond and a cozy cup",
+      "text": "This morning I painted pale clouds at my easel and swung slowly beneath the big oak tree. Later I checked on the snails among the lettuce and dropped one tiny leaf into the pond to watch the circles grow. Before dusk I warmed my stubby feet with a cup of chamomile tea by the bakery window. Tonight the air felt crisp and calm on the hill as I wished on the first bright stars.",
+      "image": "assets/diary/2026-11-30.webp",
+      "image_alt": "Pinto stands peacefully beside the quiet pond surrounded by cattails and wildflowers, watching soft ripples spread around a single floating leaf near the lily pads."
     }
   ],
   "today": {
-    "date": "2026-11-28",
-    "intention": "Pinto wants to play soft notes on his wooden xylophone and visit the garden snails.",
+    "date": "2026-12-01",
+    "intention": "Pinto wants to water the tender lettuce and paint the pale morning sky.",
     "favorite_activity_ids": [
-      "play_xylophone",
-      "hum_tunes",
-      "talk_to_snails"
+      "water_lettuce",
+      "paint_the_sky",
+      "warm_tea"
     ]
   },
   "home_inside": {
@@ -640,6 +651,13 @@
       "image": "assets/paintings/2026-11-27.webp",
       "image_alt": "A simple, childlike watercolor painting of a small wooden xylophone with soft pastel keys resting in a patch of green clover with two little mallets beside it.",
       "note": "I painted my xylophone keys in soft blue, sage, yellow, and terracotta. One tiny mallet wobbled a little on the wet paper."
+    },
+    {
+      "date": "2026-11-30",
+      "title": "My cozy cup of chamomile tea",
+      "image": "assets/paintings/2026-11-30.webp",
+      "image_alt": "A simple, childlike watercolor painting of a small speckled teacup filled with warm golden chamomile tea and soft wisps of steam on a dusty-blue coaster beside two tiny daisies.",
+      "note": "I painted my favorite speckled teacup while the tea was still steaming. The little blue flowers on the cup came out cozy and wobbly."
     }
   ],
   "letters": [
@@ -673,32 +691,32 @@
   ],
   "happenings": [
     {
-      "id": "felt-mallets",
-      "date": "2026-11-28",
-      "place": "music",
-      "title": "Crossed felt mallets",
-      "text": "Pinto's two soft felt mallets are resting neatly on the xylophone under the striped canopy."
-    },
-    {
-      "id": "sweet-pea-pod",
-      "date": "2026-11-28",
+      "id": "december-lettuce",
+      "date": "2026-12-01",
       "place": "garden",
-      "title": "A plump sweet pea pod",
-      "text": "A bright green sweet pea pod is curling gently along the rustic garden fence."
+      "title": "Crisp morning lettuce",
+      "text": "The crinkled lettuce leaves are glistening with cool December morning dew inside the twig fence."
     },
     {
-      "id": "swing-leaf",
-      "date": "2026-11-28",
-      "place": "swing",
-      "title": "A leaf on the swing seat",
-      "text": "One soft yellow leaf drifted down and landed right in the middle of the wooden swing seat."
+      "id": "fresh-cream-paper",
+      "date": "2026-12-01",
+      "place": "easel",
+      "title": "Fresh cream paper",
+      "text": "A clean sheet of thick cream watercolor paper is clipped onto Pinto's easel, waiting for pale morning colors."
     },
     {
-      "id": "calm-lily-pads",
-      "date": "2026-11-28",
-      "place": "pond",
-      "title": "Three calm lily pads",
-      "text": "Soft morning ripples are rocking the green lily pads gently across the quiet pond."
+      "id": "honey-waffles-scent",
+      "date": "2026-12-01",
+      "place": "bakery",
+      "title": "Warm honey waffles",
+      "text": "The gentle smell of warm honey waffles and chamomile tea is drifting out from the bakery window."
+    },
+    {
+      "id": "clear-pale-sky",
+      "date": "2026-12-01",
+      "place": "hill",
+      "title": "Clear pale sky",
+      "text": "From the top of the grassy hill, a soft band of dusty blue stretches all the way across the meadow."
     }
   ]
 }
