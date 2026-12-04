@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-03",
   "bean": {
     "name": "Pinto",
     "placeholder_name": "Pinto",
@@ -23,7 +23,7 @@
       "painting with soft colors",
       "baking tiny warm bread"
     ],
-    "mood_word": "peaceful",
+    "mood_word": "cozy",
     "memories": [
       {
         "date": "2026-11-10",
@@ -60,6 +60,10 @@
       {
         "date": "2026-11-30",
         "text": "Watched soft ripples grow across the quiet pond before sipping warm chamomile tea."
+      },
+      {
+        "date": "2026-12-02",
+        "text": "Baked three tiny soft loaves at the bakery window and painted tiny leaves on smooth pebbles."
       }
     ],
     "name_story": "His formal name is Pinto Bean, and everyone in the meadow calls him Pinto. He listened to the soft sounds of the meadow, and it felt just right.",
@@ -362,7 +366,7 @@
         "play": 0.35,
         "wonder": 0.15
       },
-      "preference_weight": 1.1
+      "preference_weight": 1.2
     },
     {
       "id": "paint_the_sky",
@@ -559,15 +563,22 @@
       "text": "This morning I painted pale clouds at my easel and swung slowly beneath the big oak tree. Later I checked on the snails among the lettuce and dropped one tiny leaf into the pond to watch the circles grow. Before dusk I warmed my stubby feet with a cup of chamomile tea by the bakery window. Tonight the air felt crisp and calm on the hill as I wished on the first bright stars.",
       "image": "assets/diary/2026-11-30.webp",
       "image_alt": "Pinto stands peacefully beside the quiet pond surrounded by cattails and wildflowers, watching soft ripples spread around a single floating leaf near the lily pads."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Soft bread and painted pebbles",
+      "text": "This morning I baked three tiny round loaves at the bakery window, and every crust stayed nice and soft. Afterwards I painted tiny sage leaves on three smooth pebbles at my easel. In the afternoon I swung gently under the oak tree and curled up for a cozy nap beneath my patchwork quilt. At dusk I gathered a few crisp sweet peas in the garden and wished on the bright winter stars.",
+      "image": "assets/diary/2026-12-02.webp",
+      "image_alt": "Pinto stands happily beside the little stone bakery window admiring three tiny round warm loaves cooling on a cream linen napkin in soft morning light."
     }
   ],
   "today": {
-    "date": "2026-12-01",
-    "intention": "Pinto wants to water the tender lettuce and paint the pale morning sky.",
+    "date": "2026-12-03",
+    "intention": "Pinto wants to read his picture books under the big tree and take a slow swing.",
     "favorite_activity_ids": [
-      "water_lettuce",
-      "paint_the_sky",
-      "warm_tea"
+      "read_books",
+      "swing_gently",
+      "paint_pebbles"
     ]
   },
   "home_inside": {
@@ -658,6 +669,13 @@
       "image": "assets/paintings/2026-11-30.webp",
       "image_alt": "A simple, childlike watercolor painting of a small speckled teacup filled with warm golden chamomile tea and soft wisps of steam on a dusty-blue coaster beside two tiny daisies.",
       "note": "I painted my favorite speckled teacup while the tea was still steaming. The little blue flowers on the cup came out cozy and wobbly."
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Three smooth pebbles with tiny leaves",
+      "image": "assets/paintings/2026-12-02.webp",
+      "image_alt": "A simple, childlike watercolor painting of three smooth round pebbles decorated with tiny sage-green leaves and pale cream dots on cream watercolor paper.",
+      "note": "I found three smooth pebbles near the pond and painted little sprouts on them. The roundest one looked a bit like a tiny pillow."
     }
   ],
   "letters": [
@@ -691,32 +709,32 @@
   ],
   "happenings": [
     {
-      "id": "december-lettuce",
-      "date": "2026-12-01",
-      "place": "garden",
-      "title": "Crisp morning lettuce",
-      "text": "The crinkled lettuce leaves are glistening with cool December morning dew inside the twig fence."
-    },
-    {
-      "id": "fresh-cream-paper",
-      "date": "2026-12-01",
-      "place": "easel",
-      "title": "Fresh cream paper",
-      "text": "A clean sheet of thick cream watercolor paper is clipped onto Pinto's easel, waiting for pale morning colors."
-    },
-    {
-      "id": "honey-waffles-scent",
-      "date": "2026-12-01",
+      "id": "three-soft-loaves",
+      "date": "2026-12-03",
       "place": "bakery",
-      "title": "Warm honey waffles",
-      "text": "The gentle smell of warm honey waffles and chamomile tea is drifting out from the bakery window."
+      "title": "Three soft tiny loaves",
+      "text": "Three miniature round loaves with soft golden crusts are resting on a linen cloth by the bakery window."
     },
     {
-      "id": "clear-pale-sky",
-      "date": "2026-12-01",
-      "place": "hill",
-      "title": "Clear pale sky",
-      "text": "From the top of the grassy hill, a soft band of dusty blue stretches all the way across the meadow."
+      "id": "folded-blue-blanket",
+      "date": "2026-12-03",
+      "place": "tree",
+      "title": "A folded blue blanket",
+      "text": "Pinto's dusty-blue reading blanket is folded neatly on the wooden bench beneath the big oak tree."
+    },
+    {
+      "id": "quiet-swing-ropes",
+      "date": "2026-12-03",
+      "place": "swing",
+      "title": "Quiet morning ropes",
+      "text": "A gentle breeze is rocking the empty wooden tree swing just an inch back and forth."
+    },
+    {
+      "id": "pebbles-with-leaves",
+      "date": "2026-12-03",
+      "place": "easel",
+      "title": "Pebbles with tiny leaves",
+      "text": "Three smooth pebbles painted with tiny sage leaves are lined up neatly beside Pinto's paint box."
     }
   ]
 }
