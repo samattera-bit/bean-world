@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-05",
   "bean": {
     "name": "Pinto",
     "placeholder_name": "Pinto",
@@ -23,7 +23,7 @@
       "painting with soft colors",
       "baking tiny warm bread"
     ],
-    "mood_word": "cozy",
+    "mood_word": "peaceful",
     "memories": [
       {
         "date": "2026-11-10",
@@ -64,6 +64,10 @@
       {
         "date": "2026-12-02",
         "text": "Baked three tiny soft loaves at the bakery window and painted tiny leaves on smooth pebbles."
+      },
+      {
+        "date": "2026-12-04",
+        "text": "Read my favorite picture book under the big oak tree and swung slowly while soft clouds drifted by."
       }
     ],
     "name_story": "His formal name is Pinto Bean, and everyone in the meadow calls him Pinto. He listened to the soft sounds of the meadow, and it felt just right.",
@@ -240,7 +244,7 @@
         "play": 0.1,
         "wonder": 0.35
       },
-      "preference_weight": 1.1
+      "preference_weight": 1.2
     },
     {
       "id": "cloud_watching",
@@ -570,15 +574,22 @@
       "text": "This morning I baked three tiny round loaves at the bakery window, and every crust stayed nice and soft. Afterwards I painted tiny sage leaves on three smooth pebbles at my easel. In the afternoon I swung gently under the oak tree and curled up for a cozy nap beneath my patchwork quilt. At dusk I gathered a few crisp sweet peas in the garden and wished on the bright winter stars.",
       "image": "assets/diary/2026-12-02.webp",
       "image_alt": "Pinto stands happily beside the little stone bakery window admiring three tiny round warm loaves cooling on a cream linen napkin in soft morning light."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Picture books and a slow swing",
+      "text": "This morning I tried my soft paints at the easel before taking a slow swing under the big oak tree. Later I curled up in the reading nook with my favorite picture book while puffy clouds drifted overhead. In the afternoon I chatted softly with the garden snails, sipped warm chamomile tea, and dropped one leaf in the pond to count the ripples. After a cozy nap under my quilt, I read one more story and climbed the hill to wish on the bright winter stars.",
+      "image": "assets/diary/2026-12-04.webp",
+      "image_alt": "Pinto sits happily on his wooden rope swing beneath the big meadow oak tree with his tiny feet dangling, beside a folded dusty-blue blanket and an open picture book on the grass."
     }
   ],
   "today": {
-    "date": "2026-12-03",
-    "intention": "Pinto wants to read his picture books under the big tree and take a slow swing.",
+    "date": "2026-12-05",
+    "intention": "Pinto wants to visit the garden snails and hum a quiet tune in the music corner.",
     "favorite_activity_ids": [
-      "read_books",
-      "swing_gently",
-      "paint_pebbles"
+      "talk_to_snails",
+      "hum_tunes",
+      "warm_tea"
     ]
   },
   "home_inside": {
@@ -676,6 +687,13 @@
       "image": "assets/paintings/2026-12-02.webp",
       "image_alt": "A simple, childlike watercolor painting of three smooth round pebbles decorated with tiny sage-green leaves and pale cream dots on cream watercolor paper.",
       "note": "I found three smooth pebbles near the pond and painted little sprouts on them. The roundest one looked a bit like a tiny pillow."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "My tree swing and a quiet book",
+      "image": "assets/paintings/2026-12-04.webp",
+      "image_alt": "A simple, childlike watercolor painting of a wooden rope swing hanging from a leafy oak branch over soft green grass with a tiny open picture book below and two puffy clouds.",
+      "note": "I painted my wooden swing hanging from the big oak branch after I finished my story. The ropes came out a little wiggly on the soft paper, just like they sway in the wind."
     }
   ],
   "letters": [
@@ -709,32 +727,32 @@
   ],
   "happenings": [
     {
-      "id": "three-soft-loaves",
-      "date": "2026-12-03",
-      "place": "bakery",
-      "title": "Three soft tiny loaves",
-      "text": "Three miniature round loaves with soft golden crusts are resting on a linen cloth by the bakery window."
+      "id": "snail-morning-dew",
+      "date": "2026-12-05",
+      "place": "garden",
+      "title": "Dewdrops on the lettuce",
+      "text": "Tiny silvery dewdrops are resting on the big lettuce leaves while two slow snails wake up in the garden."
     },
     {
-      "id": "folded-blue-blanket",
-      "date": "2026-12-03",
+      "id": "wooden-mallets-ready",
+      "date": "2026-12-05",
+      "place": "music",
+      "title": "Two little mallets waiting",
+      "text": "Pinto's two smooth wooden mallets are lined up neatly beside the xylophone under the striped canopy."
+    },
+    {
+      "id": "drifting-oak-leaf",
+      "date": "2026-12-05",
+      "place": "pond",
+      "title": "One drifting oak leaf",
+      "text": "A single pale oak leaf is floating slowly across the quiet pond past the green lily pads."
+    },
+    {
+      "id": "picture-book-bookmark",
+      "date": "2026-12-05",
       "place": "tree",
-      "title": "A folded blue blanket",
-      "text": "Pinto's dusty-blue reading blanket is folded neatly on the wooden bench beneath the big oak tree."
-    },
-    {
-      "id": "quiet-swing-ropes",
-      "date": "2026-12-03",
-      "place": "swing",
-      "title": "Quiet morning ropes",
-      "text": "A gentle breeze is rocking the empty wooden tree swing just an inch back and forth."
-    },
-    {
-      "id": "pebbles-with-leaves",
-      "date": "2026-12-03",
-      "place": "easel",
-      "title": "Pebbles with tiny leaves",
-      "text": "Three smooth pebbles painted with tiny sage leaves are lined up neatly beside Pinto's paint box."
+      "title": "A ribbon bookmark",
+      "text": "Pinto's favorite picture book is resting on the reading bench with a soft sage ribbon marking his page."
     }
   ]
 }
