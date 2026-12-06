@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "bean": {
     "name": "Pinto",
     "placeholder_name": "Pinto",
@@ -23,7 +23,7 @@
       "painting with soft colors",
       "baking tiny warm bread"
     ],
-    "mood_word": "peaceful",
+    "mood_word": "gentle",
     "memories": [
       {
         "date": "2026-11-10",
@@ -68,6 +68,10 @@
       {
         "date": "2026-12-04",
         "text": "Read my favorite picture book under the big oak tree and swung slowly while soft clouds drifted by."
+      },
+      {
+        "date": "2026-12-05",
+        "text": "Visited the garden snails three times among the lettuce leaves and hummed a slow tune under the canopy."
       }
     ],
     "name_story": "His formal name is Pinto Bean, and everyone in the meadow calls him Pinto. He listened to the soft sounds of the meadow, and it felt just right.",
@@ -188,7 +192,7 @@
         "play": 0.3,
         "wonder": 0.3
       },
-      "preference_weight": 1.2
+      "preference_weight": 1.3
     },
     {
       "id": "pick_peas",
@@ -581,15 +585,22 @@
       "text": "This morning I tried my soft paints at the easel before taking a slow swing under the big oak tree. Later I curled up in the reading nook with my favorite picture book while puffy clouds drifted overhead. In the afternoon I chatted softly with the garden snails, sipped warm chamomile tea, and dropped one leaf in the pond to count the ripples. After a cozy nap under my quilt, I read one more story and climbed the hill to wish on the bright winter stars.",
       "image": "assets/diary/2026-12-04.webp",
       "image_alt": "Pinto sits happily on his wooden rope swing beneath the big meadow oak tree with his tiny feet dangling, beside a folded dusty-blue blanket and an open picture book on the grass."
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Three snail visits and a quiet hum",
+      "text": "Yesterday I dropped a pale leaf into the pond first thing and watched the soft rings grow. I visited the garden snails three times among the dewy lettuce leaves, and they stayed right beside my stubby feet. In the afternoon I sipped warm chamomile tea and hummed a slow little tune under the striped canopy. Later I painted tiny pale dots on smooth pebbles at my easel and baked one last tray of soft rolls. At dusk I climbed the hill and made a quiet wish on the bright evening stars.",
+      "image": "assets/diary/2026-12-05.webp",
+      "image_alt": "Pinto stands in the soft morning garden among dewy lettuce leaves and sweet pea vines, smiling gently down at two small garden snails beside his stubby feet."
     }
   ],
   "today": {
-    "date": "2026-12-05",
-    "intention": "Pinto wants to visit the garden snails and hum a quiet tune in the music corner.",
+    "date": "2026-12-06",
+    "intention": "Pinto wants to bake tiny soft rolls and watch the clouds drift past the big oak tree.",
     "favorite_activity_ids": [
-      "talk_to_snails",
-      "hum_tunes",
-      "warm_tea"
+      "bake_tiny_bread",
+      "cloud_watching",
+      "watch_lily_pads"
     ]
   },
   "home_inside": {
@@ -694,6 +705,13 @@
       "image": "assets/paintings/2026-12-04.webp",
       "image_alt": "A simple, childlike watercolor painting of a wooden rope swing hanging from a leafy oak branch over soft green grass with a tiny open picture book below and two puffy clouds.",
       "note": "I painted my wooden swing hanging from the big oak branch after I finished my story. The ropes came out a little wiggly on the soft paper, just like they sway in the wind."
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Sweet peas and a warm little roll",
+      "image": "assets/paintings/2026-12-05.webp",
+      "image_alt": "A simple, childlike watercolor painting on cream paper of a small woven basket of plump green sweet pea pods beside a tiny warm golden bread roll and two soft leaves against a dusty-blue wash.",
+      "note": "I painted the sweet peas I picked in the garden right beside a tiny roll from the bakery window. The green pods came out plump and a little wobbly on the cream paper."
     }
   ],
   "letters": [
@@ -727,32 +745,32 @@
   ],
   "happenings": [
     {
-      "id": "snail-morning-dew",
-      "date": "2026-12-05",
-      "place": "garden",
-      "title": "Dewdrops on the lettuce",
-      "text": "Tiny silvery dewdrops are resting on the big lettuce leaves while two slow snails wake up in the garden."
+      "id": "warm-rolls-cooling",
+      "date": "2026-12-06",
+      "place": "bakery",
+      "title": "Tiny rolls on the windowsill",
+      "text": "A fresh batch of tiny soft bread rolls is cooling on a folded cream napkin by the bakery window."
     },
     {
-      "id": "wooden-mallets-ready",
-      "date": "2026-12-05",
-      "place": "music",
-      "title": "Two little mallets waiting",
-      "text": "Pinto's two smooth wooden mallets are lined up neatly beside the xylophone under the striped canopy."
-    },
-    {
-      "id": "drifting-oak-leaf",
-      "date": "2026-12-05",
+      "id": "calm-lily-pads",
+      "date": "2026-12-06",
       "place": "pond",
-      "title": "One drifting oak leaf",
-      "text": "A single pale oak leaf is floating slowly across the quiet pond past the green lily pads."
+      "title": "Still green lily pads",
+      "text": "The pond is mirror-still this morning, with three round lily pads resting gently near the mossy edge."
     },
     {
-      "id": "picture-book-bookmark",
-      "date": "2026-12-05",
-      "place": "tree",
-      "title": "A ribbon bookmark",
-      "text": "Pinto's favorite picture book is resting on the reading bench with a soft sage ribbon marking his page."
+      "id": "pebble-dots-drying",
+      "date": "2026-12-06",
+      "place": "easel",
+      "title": "Dotted pebbles drying",
+      "text": "A neat row of smooth river pebbles dotted with soft sage and pale blue paint is drying beside Pinto's easel."
+    },
+    {
+      "id": "winter-hill-breeze",
+      "date": "2026-12-06",
+      "place": "hill",
+      "title": "Soft clouds over the hill",
+      "text": "Slow cream-colored clouds are drifting past the stargazing hill in the cool Sunday air."
     }
   ]
 }
